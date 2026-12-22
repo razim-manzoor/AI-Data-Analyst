@@ -1,4 +1,6 @@
-# 🤖 AI Data Analyst
+# AI Data Analyst
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-Multi--Agent-1C3C3C?style=flat) ![Streamlit](https://img.shields.io/badge/Streamlit-UI-FF4B4B?style=flat&logo=streamlit&logoColor=white) ![LLM](https://img.shields.io/badge/AI-Workflow_Automation-2f6647?style=flat)
 
 **Universal Data Analysis Platform** powered by multi-agent AI and LangGraph workflows.
 
